@@ -2,6 +2,7 @@ import Watch from "../assets/Watch-img.png";
 import Navbar from "../components/Navbar.jsx"
 import RightCartBar from "../components/BagArea.jsx"
 import { Link } from "react-router-dom";
+import { FaStar } from "react-icons/fa";
 
 const items = [
   {
@@ -38,7 +39,6 @@ function ItemView() {
         <div className="flex gap-6">
           <div className="flex flex-col gap-4">
               <div>
-                {/*left thumbnails*/}
                 <div className="w-16 h-16 mb-5 bg-white rounded-xl flex items-center justify-center cursor-pointer">
                     <img
                   src={item.image1}
@@ -65,7 +65,6 @@ function ItemView() {
               </div> 
           </div>
 
-          {/*Product image */}
           <div className="bg-white rounded-2xl shadow p-10 flex items-center justify-center">
             
               <img
@@ -78,38 +77,33 @@ function ItemView() {
           </div>
         </div>
 
-        {/* Right section text */}
         <div>
           <h1 className="text-3xl font-bold">{item.name}</h1>
           <p className="text-gray-500 mt-1">{item.model}</p>
 
-          {/* Rating */}
           <div className="flex items-center gap-3 mt-3">
             <div className="flex text-green-500 text-lg">
-              ★★★★★
+              {[...Array(5)].map((_, i) => (
+                <FaStar key={i} />
+              ))}
             </div>
             <span className="text-sm text-gray-600">{item.rating} / 5</span>
           </div>
 
-          {/* Price */}
           <p className="text-2xl font-bold mt-6">${item.price}</p>
 
-          {/* Short description */}
           <p className="text-gray-600 mt-4 leading-relaxed">
            {item.ShortDescription}
           </p>
 
-          {/* Add to bag */}
           <button className="mt-6 bg-black text-white px-6 py-3 rounded-xl flex items-center gap-2 hover:bg-gray-800 transition">
             Add to Bag
           </button>
         </div>
       </div>
 
-      {/* Divider */}
       <hr className="my-12" />
 
-      {/* Description */}
       <div>
         <h2 className="text-xl font-semibold mb-4">Description</h2>
 

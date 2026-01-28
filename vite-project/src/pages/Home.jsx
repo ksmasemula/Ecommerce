@@ -11,7 +11,6 @@ function Home() {
        <main className="flex-1 p-6">
         <Searchbar />
         <div className="mt-10 w-230">
-          {/* Product Grid Component */}
           <ProductGrid />
         </div>
         </main>

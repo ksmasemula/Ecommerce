@@ -4,7 +4,8 @@ import ItemView from "./pages/ItemView.jsx";
 import Bag from "./pages/Bag.jsx";
 import Checkout from "./pages/Checkout.jsx";
 import Payment from "./pages/payment.jsx";
-import Address from "./pages/address.jsx";
+import AddressPage from "./pages/AddressPage.jsx";
+import PaymentPage from "./pages/PaymentPage.jsx";
 
 function App() {
   return (
@@ -14,7 +15,8 @@ function App() {
         <Route path="/Bag" element={<Bag />} />
         <Route path="/Checkout" element={<Checkout />} />
         <Route path="/Payment" element={<Payment />} />
-        <Route path="/address" element={<Address />} />
+        <Route path="/address" element={<AddressPage />} />
+        <Route path="/payment-methods" element={<PaymentPage />} />
 
       </Routes>
   );
