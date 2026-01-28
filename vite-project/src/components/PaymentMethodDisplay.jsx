@@ -14,7 +14,7 @@ const PaymentMethodDisplay = ({ selectedCard, useSameAddress, onUseSameAddressCh
         <h2 className="text-xl font-semibold text-gray-900 capitalize">PAYMENT METHOD</h2>
         <Link to="/payment-methods">
           <button className="px-4 py-2 text-sm bg-gray-800 text-white rounded-lg hover:bg-gray-700 transition">
-            Change Card Details
+            Change
           </button>
         </Link>
       </div>

@@ -9,7 +9,7 @@ const AddressDisplay = ({ address }) => {
         {address && (
           <Link to="/address">
             <button className="px-4 py-2 text-sm bg-gray-800 text-white rounded-lg hover:bg-gray-700 transition">
-              Change Address
+              Change
             </button>
           </Link>
         )}
@@ -30,7 +30,7 @@ const AddressDisplay = ({ address }) => {
           <p className="text-gray-500 mb-4">No shipping address added yet</p>
           <Link to="/address">
             <button className="px-6 py-2 bg-black text-white rounded-lg hover:bg-gray-800 transition">
-              Add Shipping Address
+              Change
             </button>
           </Link>
         </div>
